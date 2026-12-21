@@ -1,6 +1,6 @@
 # MVP de Análise de Dados e Boas Práticas — esgotamento sanitário nos municípios brasileiros
 
-Projeto individual desenvolvido no Google Colab para a pós-graduação em Ciência de Dados e Analytics da PUC-Rio. O trabalho utiliza as planilhas públicas do [SINISA 2025](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/resultados-sinisa-2025), disponibilizadas pelo Ministério das Cidades, com dados de referência de 2024.
+Projeto individual desenvolvido no Google Colab para a pós-graduação em Ciência de Dados e Analytics da PUC-Rio. O trabalho utiliza as planilhas públicas do [Sistema Nacional de Informações em Saneamento Básico (SINISA) 2025](https://www.gov.br/cidades/pt-br/acesso-a-informacao/acoes-e-programas/saneamento/sinisa/resultados-sinisa/resultados-sinisa-2025), disponibilizadas pelo Ministério das Cidades, com dados de referência de 2024.
 
 O objetivo é analisar como o atendimento pela rede coletora de esgoto varia entre as macrorregiões brasileiras e como ele se relaciona com o indicador de tratamento, com um recorte complementar de Maricá, Niterói e Saquarema. A base principal reúne 2.749 municípios participantes e 52 variáveis. A análise é descritiva e considera os dados indisponíveis e os limites das comparações.
 
